@@ -1,0 +1,199 @@
+{
+ "own seconds": 10,
+ "highs seconds": 60,
+ "scipy": "1.18.1",
+ "rows": [
+  {
+   "size": 10,
+   "seed": 1,
+   "own": {
+    "first": 0.07334648199999999,
+    "cost": 20,
+    "low": 4,
+    "seconds": 10.184694370999999
+   },
+   "highs": {
+    "cost": 399,
+    "low": 9.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 10,
+   "seed": 2,
+   "own": {
+    "first": 0.220917731,
+    "cost": 11,
+    "low": 1,
+    "seconds": 10.86782807
+   },
+   "highs": {
+    "cost": 4583,
+    "low": 1.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 10,
+   "seed": 3,
+   "own": {
+    "first": 0.08060883199999999,
+    "cost": 12,
+    "low": 2,
+    "seconds": 10.42304172
+   },
+   "highs": {
+    "cost": 4910,
+    "low": 4.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 15,
+   "seed": 1,
+   "own": {
+    "first": 0.13375637399999998,
+    "cost": 21,
+    "low": 2,
+    "seconds": 10.342465162999998
+   },
+   "highs": {
+    "cost": 6868,
+    "low": 3.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 15,
+   "seed": 2,
+   "own": {
+    "first": 0.28872610299999996,
+    "cost": 17,
+    "low": 1,
+    "seconds": 10.648825529
+   },
+   "highs": {
+    "cost": 6737,
+    "low": 1.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 15,
+   "seed": 3,
+   "own": {
+    "first": 0.153077063,
+    "cost": 15,
+    "low": 0,
+    "seconds": 10.850531881999999
+   },
+   "highs": {
+    "cost": 7084,
+    "low": 0,
+    "seconds": 60.1,
+    "proven": false
+   }
+  },
+  {
+   "size": 25,
+   "seed": 1,
+   "own": {
+    "first": 0.28548140899999996,
+    "cost": 11,
+    "low": 8,
+    "seconds": 11.333494218
+   },
+   "highs": {
+    "cost": 9990,
+    "low": 8.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 25,
+   "seed": 2,
+   "own": {
+    "first": 0.42895965199999997,
+    "cost": 4,
+    "low": 1,
+    "seconds": 10.951682020999998
+   },
+   "highs": {
+    "cost": 10061,
+    "low": 1.0,
+    "seconds": 61.3,
+    "proven": false
+   }
+  },
+  {
+   "size": 25,
+   "seed": 3,
+   "own": {
+    "first": 0.36880472599999997,
+    "cost": 6,
+    "low": 0,
+    "seconds": 10.868779018
+   },
+   "highs": {
+    "cost": 10,
+    "low": 0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 40,
+   "seed": 1,
+   "own": {
+    "first": 0.47407726,
+    "cost": 384,
+    "low": 16,
+    "seconds": 10.702890054
+   },
+   "highs": {
+    "cost": 18962,
+    "low": 16.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 40,
+   "seed": 2,
+   "own": {
+    "first": 1.5549178460000002,
+    "cost": 184,
+    "low": 1,
+    "seconds": 10.654614230000002
+   },
+   "highs": {
+    "cost": 18796,
+    "low": 1.0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  },
+  {
+   "size": 40,
+   "seed": 3,
+   "own": {
+    "first": 1.6284909010000002,
+    "cost": 213,
+    "low": 0,
+    "seconds": 10.882357156
+   },
+   "highs": {
+    "cost": 18594,
+    "low": 0,
+    "seconds": 60.0,
+    "proven": false
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--csp-->
+<title>เวรดี: จัดตารางเวรที่พิสูจน์ได้</title>
+<meta name="claude:search" content="Wendee (เวรดี), a shift roster maker for hospital wards, shops and guards. Plans a month that obeys every rule and shares nights and weekends fairly. If no roster exists it proves so, names the rules that clash and finds the smallest way out. Repairs a roster after sudden sick leave with the fewest changes. Exports Excel, pictures and calendars. Works in the browser, nothing is uploaded. Thai and English; a grid of days coloured like the sky at the hour of each shift.">
+<style>/*{{style.css}}*/</style>
+</head>
+<body>
+<header>
+  <a class="name" href="#roster" data-t="name">เวรดี</a>
+  <nav><a href="#roster" data-t="navRoster"></a><a href="#team" data-t="navTeam"></a><a href="#rules" data-t="navRules"></a><a href="#more" data-t="navMore"></a></nav>
+  <button id="lang" class="quiet"></button>
+</header>
+<main>
+<section id="roster-view">
+  <div id="welcome" class="wrap" hidden>
+    <h1 data-t="title"></h1>
+    <p class="lead" data-t="lead"></p>
+    <p class="row"><button class="main" id="startOwn" data-t="startOwn"></button><button id="tryHard" data-t="tryHard"></button></p>
+  </div>
+  <div class="wrap bar">
+    <div class="month"><button id="prev" class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><h2 id="month"></h2><button id="next" class="arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    <div class="row"><button class="main" id="make" data-t="make"></button><button id="stop" class="main" data-t="stop" hidden></button><button id="undo" data-t="undo" hidden></button><button id="export" data-t="export"></button></div>
+  </div>
+  <div class="wrap"><div id="news" role="status" aria-live="polite"></div></div>
+  <div class="sheet"><table id="grid"></table></div>
+  <div class="wrap under"><p id="legend" class="legend"></p><p><button id="lastWeek" class="quiet" data-t="lastWeek" aria-pressed="false"></button></p></div>
+</section>
+<section id="team-view" class="wrap" hidden>
+  <h2 data-t="teamTitle"></h2><p data-t="teamText"></p>
+  <div class="scroll"><table class="form" id="people"></table></div>
+  <p class="row"><button id="addPerson" data-t="addPerson"></button></p>
+  <details id="many"><summary data-t="addMany"></summary><label class="field"><span data-t="manyHint"></span><textarea id="names" rows="5"></textarea></label><button id="addNames" data-t="add"></button></details>
+  <h2 data-t="tags"></h2><div id="tags" class="chips"></div>
+  <h2 data-t="pairs"></h2><div id="pairs"></div>
+  <h2 data-t="enough"></h2><p data-t="enoughText"></p><p class="row"><button id="enough" data-t="enoughRun"></button><output id="enoughOut"></output></p>
+</section>
+<section id="rules-view" class="wrap" hidden>
+  <h2 data-t="shiftsTitle"></h2><div class="scroll"><table class="form" id="shifts"></table></div><p><button id="addShift" data-t="addShift"></button></p>
+  <h2 data-t="needTitle"></h2><p data-t="needText"></p><div class="scroll"><table class="form" id="needs"></table></div><p class="row" id="addNeed"></p>
+  <h2 data-t="rulesTitle"></h2><p data-t="rulesText"></p><div id="limits"></div><p class="small" id="source"></p>
+  <h2 data-t="fairTitle"></h2><div id="fair"></div><p class="small" data-t="fairText"></p>
+</section>
+<section id="more-view" class="wrap" hidden>
+  <h2 data-t="moreTitle"></h2><p data-t="private"></p>
+  <p class="row"><button id="saveFile" data-t="saveFile"></button><label class="button"><input id="openFile" type="file" accept=".json,application/json"><span data-t="openFile"></span></label><button id="startAgain" data-t="startOwn"></button><button id="erase" class="quiet" data-t="erase"></button></p>
+  <h2 data-t="howTitle"></h2><ol class="plain" id="how"></ol>
+  <h2 data-t="limitTitle"></h2><ul class="plain" id="notes"></ul><p class="small" data-t="source2"></p>
+</section>
+</main>
+<dialog id="box"></dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*{{data}}*/</script>
+<script>/*{{text.js}}*/</script>
+<script>/*{{samples.js}}*/</script>
+<script id="logic">/*{{model.js}}*/
+/*{{engine.js}}*/
+/*{{worker.js}}*/</script>
+<script>/*{{check.js}}*/
+/*{{explain.js}}*/
+/*{{xlsx.js}}*/
+/*{{app.js}}*/</script>
+</body>
+</html>
